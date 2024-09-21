@@ -48,3 +48,5 @@
   - Shotgun
   - Machine gun
   - Grenade launcher
+
+(original idea based on https://github.com/nixon-voxell/lumina/issues/2)
