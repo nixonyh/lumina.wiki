@@ -49,4 +49,4 @@
   - Machine gun
   - Grenade launcher
 
-(original idea based on https://github.com/nixon-voxell/lumina/issues/2)
+(original idea based on #2)
